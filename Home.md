@@ -20,6 +20,5 @@ You can start adding mod directly by dragging and dropping files directly on the
 ![ModManage](https://deframet.plsfk.me/Mattmum.gif)
 
 Tip: That works also with multiple mods selected!
-![MultiMod](https://deframet.plsfk.me/fK5LypF.gif)
 
 ### If you find any bug or want to request a new feature, feel free to open an issue.

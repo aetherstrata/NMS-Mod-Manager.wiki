@@ -6,7 +6,7 @@ First things first, place the executable inside the No Man's Sky directory.
 ![Directory](https://deframet.plsfk.me/FKVGQ5J.png).
 
 Then all you have to do is open it and start managing your mods.<br/>
-**Tip:** _You can create a shortcut to your desktop to not have to always have the mod manager at your hand._
+**Tip:** _You can create a shortcut to your desktop to always have the mod manager at your hand._
 
 ## Managing mods
 

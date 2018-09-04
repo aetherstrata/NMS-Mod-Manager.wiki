@@ -15,7 +15,7 @@ You can start adding mod directly by dragging and dropping files directly on the
 `Enable Mods` and `Disable Mods` will respectively unlock or lock the mod loading.
 ![ModLock](https://deframet.plsfk.me/4pASdgI.gif)
 
-`Enable` will copy the selected mods in the `Available mods` tab from the mods store folder to the game folder.
+`Enable` will copy the selected mods in the `Available mods` tab from the mods store folder to the game folder.<br/>
 `Disable` will delete the selected mods in the `Enabled mods` tab from the game folder.
 ![ModManage](https://deframet.plsfk.me/Mattmum.gif)
 
